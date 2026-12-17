@@ -4,14 +4,7 @@ Descript is a visualization authoring tool that manipulate images to parametrize
 Descript lets you sample regions from hand-drawn or photographed images, curate them into reusable palettes, bind them
 to data, and compose them into data-bound glyphs.
 
-
-<p align="center">
-<video controls  height="450">
-    <source src="figure/demo.mp4" type="video/mp4">
-</video>
- </p>
-
-
+https://github.com/user-attachments/assets/aac546aa-f09c-4919-8140-24f0a5d65ef1
 
 ## Standalone
 
